@@ -1,7 +1,10 @@
 {
-  "name": "timing-mcp-server",
+  "name": "@iflow-mcp/tomoyanakano-timing-mcp-server",
   "version": "1.0.0",
   "main": "index.js",
+  "bin": {
+    "iflow-mcp-tomoyanakano-timing-mcp-server": "./dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "lint": "eslint src/**/*.ts",
@@ -12,7 +15,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "MCP server for Timing application features - manage time tracking and tasks efficiently",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.11.0",
     "timing-api-client": "^0.1.5",
